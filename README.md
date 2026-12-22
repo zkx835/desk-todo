@@ -1,12 +1,18 @@
 # Desk Todo · 留白
 
+**[▶ 体验留白 · Try task board ↗](https://zkx835.github.io/desk-todo/)**
+
+点击「试试这段示例」再选「整理待办」。网页版使用本地规则和浏览器存储，支持展示窗，不调用模型。请勿输入私密内容。
+
+Try the sample and open a second display. The web edition uses browser storage and local rules, with no AI service or SQLite server.
+
 A local task board that flags ambiguous deadlines and mirrors the list on a second display.
 
 “周五晚上之前交报告”没有精确截止点。留白先把它放进待确认区，避免猜一个时间。主窗口整理任务，第二个窗口可拖到桌面小屏。
 
 ![Desk Todo · 留白 · local preview](docs/preview.png)
 
-## 快速体验 / Quick start
+## 本地运行 / Run locally
 
 Python 3.10+ · standard library · SQLite · HTML / JavaScript
 
